@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, Navigate, Outlet  } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, Navigate, Outlet, Link  } from "react-router-dom";
 
 //Importar Nav
 import NavBar from "./components/NavBar";
@@ -6,14 +6,14 @@ import NavBar from "./components/NavBar";
 //Importar Paginas
 import Home from "./pages/Home";
 import Login from "./pages/Login";
-import Products from "./pages/Products";
+import Foro from "./pages/Foro";
 
 const NavLayout = () => {
   return (
-    <>
+    <div className="flex flex-row">
       <NavBar />
       <Outlet />
-    </>
+    </div>
   )
 }
 
@@ -29,7 +29,7 @@ const App = () => {
       <Routes>
         <Route element={<NavLayout />}>
           <Route path="/home" element={<Home />} />
-          <Route path="/products" element={<Products />} />
+          <Route path="/foro" element={<Foro />} />
         </Route>
         <Route element={<OnlyLayout />}>
           <Route path="/" element={<Login />} />

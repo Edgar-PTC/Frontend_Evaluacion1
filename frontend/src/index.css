@@ -1,8 +1,18 @@
 :root {
-  --primary-color: #4f46e5;
-  --secondary-color: #fbbf24;
-  --background-color: #f9fafb;
-  --text-color: #111827;
+  --blue_2F26A7: #2F26A7;
+  --blue_5F8BBE: #5F8BBE;
+  --blue_5B85C8: #5B85C8;
+  --blue_2F26A7: #2F26A7;
+  --blue_C1D6ED: #C1D6ED;
+  --blue_ADC3DA: #ADC3DA;
+  --purple: #625FBE;
+  --cyan: #EEFFFF;
+  --Red: #FF0000;
+  --Green: #00FF00;
 }
 
 @import "tailwindcss";
+
+body{
+  background-color: var(--blue_C1D6ED);
+}
